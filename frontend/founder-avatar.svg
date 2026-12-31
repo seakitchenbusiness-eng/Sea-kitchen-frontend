@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <!-- Placeholder 3D-style avatar (original artwork). Replace with a real founder photo when available. -->
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="28%" r="85%"><stop offset="0" stop-color="#d9f1ea"/><stop offset="1" stop-color="#7fbfae"/></radialGradient>
+    <radialGradient id="skin" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#f6c9a0"/><stop offset=".65" stop-color="#dd9f72"/><stop offset="1" stop-color="#b87750"/></radialGradient>
+    <radialGradient id="hair" cx="38%" cy="22%" r="80%"><stop offset="0" stop-color="#5a4038"/><stop offset=".55" stop-color="#2e1f1b"/><stop offset="1" stop-color="#170f0d"/></radialGradient>
+    <radialGradient id="shirt" cx="35%" cy="15%" r="95%"><stop offset="0" stop-color="#2f9c80"/><stop offset=".6" stop-color="#176b57"/><stop offset="1" stop-color="#0c4235"/></radialGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a86a45"/><stop offset="1" stop-color="#d4956a"/></linearGradient>
+    <clipPath id="circle"><circle cx="120" cy="120" r="120"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="240" height="240" fill="url(#bg)"/>
+    <path d="M32 240c4-48 40-68 88-68s84 20 88 68z" fill="url(#shirt)"/>
+    <path d="M101 140h38v36c-6 14-32 14-38 0z" fill="url(#neck)"/>
+    <path d="M99 172l21 18-17 9-12-22zm42 0l-21 18 17 9 12-22z" fill="#eef7f4"/>
+    <ellipse cx="70" cy="112" rx="11" ry="15" fill="url(#skin)"/>
+    <ellipse cx="170" cy="112" rx="11" ry="15" fill="url(#skin)"/>
+    <ellipse cx="120" cy="106" rx="50" ry="57" fill="url(#skin)"/>
+    <path d="M68 108C54 52 94 30 126 34c36 3 58 28 46 76-4-22-10-34-18-40-22 12-55 14-73 4-7 8-11 18-13 34z" fill="url(#hair)"/>
+    <path d="M89 98q11-7 22-1M129 97q11-6 22 1" fill="none" stroke="#2e1f1b" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="100" cy="112" rx="6" ry="7" fill="#2a1a15"/>
+    <ellipse cx="140" cy="112" rx="6" ry="7" fill="#2a1a15"/>
+    <circle cx="102" cy="109" r="2" fill="#fff"/>
+    <circle cx="142" cy="109" r="2" fill="#fff"/>
+    <path d="M120 116q-7 15 2 17" fill="none" stroke="#a86a45" stroke-width="4" stroke-linecap="round"/>
+    <path d="M102 141q18 17 36 0z" fill="#fff" stroke="#8d3f36" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="88" cy="131" rx="9" ry="5" fill="#e2705a" opacity=".28"/>
+    <ellipse cx="152" cy="131" rx="9" ry="5" fill="#e2705a" opacity=".28"/>
+  </g>
+</svg>

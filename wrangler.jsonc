@@ -1,0 +1,13 @@
+{
+  "name": "sea-kitchen-frontend",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "./frontend",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "BACKEND_URL": "https://sea-kitchen-backend.onrender.com"
+  }
+}
